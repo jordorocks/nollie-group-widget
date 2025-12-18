@@ -1,0 +1,144 @@
+.container {
+    background: #2b303b;
+    border-radius: 8px;
+    padding: 24px;
+    color: white;
+    border: 1px solid #374151;
+    font-family: var(--font-inter);
+    width: 100%;
+    max-width: 320px;
+}
+
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.header {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    margin: 0;
+}
+
+.controlsRow {
+    margin-bottom: 24px;
+}
+
+/* Segmented Control Styles matching screenshot somewhat */
+.segmentedControl {
+    display: flex;
+    background-color: #374151;
+    /* Lighter than card bg */
+    border-radius: 6px;
+    padding: 2px;
+    width: 100%;
+}
+
+.segmentBtn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #a0aec0;
+    padding: 6px 4px;
+    font-size: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: var(--font-inter);
+}
+
+.segmentBtn:hover {
+    color: #fff;
+}
+
+.headingRow {}
+
+.active {
+    background-color: #4a5568;
+    /* Selected state */
+    color: #fff;
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.section {
+    margin-bottom: 24px;
+}
+
+.separator {
+    height: 1px;
+    background: #374151;
+    margin: 16px 0;
+}
+
+.statHeader {
+    font-size: 14px;
+    color: #a0aec0;
+    margin-bottom: 4px;
+}
+
+.statValueRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.statValue {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.trendUp {
+    color: #4ade80;
+    /* Green */
+    font-size: 24px;
+}
+
+.trendDown {
+    color: #f87171;
+    /* Red */
+    font-size: 24px;
+}
+
+.statSubtext {
+    font-size: 12px;
+    color: #fff;
+    opacity: 0.9;
+    margin-bottom: 12px;
+}
+
+.detailsGroup {
+    margin-top: 12px;
+}
+
+.detailRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.detailLabel {
+    color: #a0aec0;
+}
+
+.detailValue {
+    color: #fff;
+    font-weight: 500;
+}
+
+.listHeader {
+    font-size: 13px;
+    color: #a0aec0;
+    margin-bottom: 8px;
+}
+
+.itemList {
+    font-size: 14px;
+    color: #fff;
+    line-height: 1.5;
+}
